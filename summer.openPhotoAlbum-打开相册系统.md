@@ -29,12 +29,14 @@ summer.openPhotoAlbum({
 
 * JS代码
 ```
+// 选取多张照片
 summer.openPhotoAlbum({
-    compressionRatio:'0.6', // 按比例压缩图片大小，值为0-1，例如：”compressionRatio” : 0.5；注：type为multiple时不支持此参数
-    callback : function (args){
-        var resStr = JSON.stringify(args);
-        console.log(resStr);
-    }
+	type:"multiple", // type：值为multiple时，表示支持选多张图片；为其它值或不传时为只能单选
+	maxCount:'2',    // 图片最大数量
+	callback : function (args){
+	     var resStr = JSON.stringify(args);
+	     console.log(resStr);
+        }
 });
 ```
 *  返回值-控制台输出：
